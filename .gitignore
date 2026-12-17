@@ -1,0 +1,10 @@
+/Sources/
+/Library/
+/ZIP/
+/Reports/
+/Tools/books.json
+/Tools/selection.json
+/Tools/download-errors.json
+/Tools/supplement.json
+__pycache__/
+*.pyc
